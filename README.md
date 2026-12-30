@@ -82,13 +82,11 @@ The script runs stratified 10-fold cross-validation on CL-Drive and saves `histo
 <summary>BibTeX for the AMPF-Net paper</summary>
 
 ```bibtex
-@misc{liu2026ampfnet,
-  title = {Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition},
-  author = {Liu, Wenzhuo and Duan, Yifan and Guo, Qiannan and Du, Yunsheng and Chen, Zhaokun and Zhou, Zikun and Li, Zirui and Lv, Chen and Wang, Wenshuo and Liu, Huaping},
-  year = {2026},
-  eprint = {2612.40852},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.RO}
+@article{liu2026attention,
+  title={Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition},
+  author={Liu, Wenzhuo and Duan, Yifan and Guo, Qiannan and Du, Yunsheng and Chen, Zhaokun and Zhou, Zikun and Li, Zirui and Lv, Chen and Wang, Wenshuo and Liu, Huaping},
+  journal={arXiv preprint arXiv:2612.40852},
+  year={2026}
 }
 ```
 
