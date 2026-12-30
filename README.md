@@ -78,8 +78,7 @@ The script runs stratified 10-fold cross-validation on CL-Drive and saves `histo
 
 ## Citation
 
-<details>
-<summary>BibTeX for the AMPF-Net paper</summary>
+BibTeX for the AMPF-Net paper
 
 ```bibtex
 @article{liu2026attention,
@@ -89,8 +88,6 @@ The script runs stratified 10-fold cross-validation on CL-Drive and saves `histo
   year={2026}
 }
 ```
-
-</details>
 
 ## Dataset License
 
