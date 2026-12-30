@@ -46,7 +46,7 @@ This project uses the **CL-Drive** dataset for driver cognitive workload recogni
 
 - [CL-Drive dataset on Borealis](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/JJ2YZZ) (Prithila Angkan, 2025)
 
-The preprocessed dataset is stored at [`data/four_modal_processed.npz`](data/four_modal_processed.npz).
+Download the preprocessed dataset from [Baidu Netdisk](https://pan.baidu.com/s/1i5EEUziKkC21P71oQcnRDQ) (Code: `1km6`).
 
 ## Usage
 
